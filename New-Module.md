@@ -1,4 +1,6 @@
-This is an example 
+This is an example module for promotions
+
+
 	package promotion
 
 	import (
